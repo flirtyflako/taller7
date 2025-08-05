@@ -16,6 +16,3 @@ Servidor WebSocket que permite múltiples clientes conectados, reenvía mensajes
 
 ## Evidencia
 Consolas de cliente y servidor muestran mensajes con hora y origen, incluyendo cierre correcto.
-
-## Autor
-Tu Nombre
